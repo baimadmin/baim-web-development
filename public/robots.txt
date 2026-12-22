@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Tambahkan Sitemap setelah domain final aktif.
